@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and Run",
+            "type": "shell",
+            "command": "java -jar C:/Temp/KickAssembler/KickAss.jar '${file}' -o '${fileDirname}/${fileBasenameNoExtension}.prg' && taskkill //F //IM x64sc.exe 2>/dev/null; 'C:/Temp/GTK3VICE-3.9-win64/bin/x64sc.exe' '${fileDirname}/${fileBasenameNoExtension}.prg' &",
+            "options": {
+                "shell": {
+                    "executable": "C:\\Program Files\\Git\\bin\\bash.exe",
+                    "args": ["-c"]
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
